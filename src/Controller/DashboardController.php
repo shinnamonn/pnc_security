@@ -10,7 +10,7 @@ class DashboardController extends AbstractController
     #[Route('/dashboard', name: 'dashboard')]
     public function index(): Response
     {
-        return new Response("Welcome to the dashboard! (Protected area)");
+         return $this->render('dashboard/index.html.twig');
    
     }
 }
